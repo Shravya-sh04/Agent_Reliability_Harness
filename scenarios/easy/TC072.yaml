@@ -1,0 +1,7 @@
+id: TC072
+name: FAQ search test 72
+category: easy
+prompt: Use search_faq. Set query exactly to login.
+expected_tool: search_faq
+expected_arguments:
+  query: login

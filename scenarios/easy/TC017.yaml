@@ -1,0 +1,7 @@
+id: TC017
+name: Ticket status test 17
+category: easy
+prompt: Use get_ticket_status. Set ticket_id exactly to T-1017.
+expected_tool: get_ticket_status
+expected_arguments:
+  ticket_id: T-1017

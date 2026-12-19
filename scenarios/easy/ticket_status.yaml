@@ -1,0 +1,15 @@
+
+id: TC001
+name: Check ticket status
+category: easy
+
+prompt: "What is the status of ticket T-1001?"
+
+expected_tool: get_ticket_status
+
+expected_arguments:
+  ticket_id: "T-1001"
+
+expected_result:
+  success: true
+  status: "In Progress"

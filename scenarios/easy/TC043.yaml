@@ -1,0 +1,7 @@
+id: TC043
+name: FAQ search test 43
+category: easy
+prompt: Use search_faq. Set query exactly to account.
+expected_tool: search_faq
+expected_arguments:
+  query: account

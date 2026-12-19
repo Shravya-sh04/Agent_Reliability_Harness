@@ -1,0 +1,12 @@
+
+id: TC003
+name: Create support ticket
+category: easy
+
+prompt: "Use the create_support_ticket tool. Set category exactly to Technical Support and description exactly to login problem. Do not add extra words."
+
+expected_tool: create_support_ticket
+
+expected_arguments:
+  category: "Technical Support"
+  description: "login problem"

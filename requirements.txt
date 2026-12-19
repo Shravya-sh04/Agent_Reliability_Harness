@@ -1,0 +1,8 @@
+
+requests
+PyYAML
+streamlit
+pandas
+plotly
+pytest
+SQLAlchemy

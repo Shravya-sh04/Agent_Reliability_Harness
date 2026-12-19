@@ -1,0 +1,7 @@
+id: TC068
+name: FAQ search test 68
+category: easy
+prompt: Use search_faq. Set query exactly to security.
+expected_tool: search_faq
+expected_arguments:
+  query: security

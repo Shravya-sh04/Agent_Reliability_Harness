@@ -1,0 +1,7 @@
+id: TC079
+name: FAQ search test 79
+category: easy
+prompt: Use search_faq. Set query exactly to subscription.
+expected_tool: search_faq
+expected_arguments:
+  query: subscription

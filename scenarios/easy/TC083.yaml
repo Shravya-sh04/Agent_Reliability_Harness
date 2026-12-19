@@ -1,0 +1,9 @@
+id: TC083
+name: Support ticket test 83
+category: easy
+prompt: Use create_support_ticket. Set category exactly to Technical Support and description
+  exactly to account access problem.
+expected_tool: create_support_ticket
+expected_arguments:
+  category: Technical Support
+  description: account access problem

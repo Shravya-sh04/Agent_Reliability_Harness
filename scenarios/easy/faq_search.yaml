@@ -1,0 +1,11 @@
+
+id: TC002
+name: Search password FAQ
+category: easy
+
+prompt: "Use the search_faq tool to search for password reset information. Set query exactly to password. Do not answer directly."
+
+expected_tool: search_faq
+
+expected_arguments:
+  query: "password"

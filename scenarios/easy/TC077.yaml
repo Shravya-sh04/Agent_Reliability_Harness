@@ -1,0 +1,7 @@
+id: TC077
+name: FAQ search test 77
+category: easy
+prompt: Use search_faq. Set query exactly to profile.
+expected_tool: search_faq
+expected_arguments:
+  query: profile

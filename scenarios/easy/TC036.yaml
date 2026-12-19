@@ -1,0 +1,7 @@
+id: TC036
+name: Ticket status test 36
+category: easy
+prompt: Use get_ticket_status. Set ticket_id exactly to T-1036.
+expected_tool: get_ticket_status
+expected_arguments:
+  ticket_id: T-1036

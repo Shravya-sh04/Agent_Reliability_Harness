@@ -1,0 +1,9 @@
+id: TC114
+name: Support ticket test 114
+category: easy
+prompt: Use create_support_ticket. Set category exactly to Technical Support and description
+  exactly to password reset issue.
+expected_tool: create_support_ticket
+expected_arguments:
+  category: Technical Support
+  description: password reset issue

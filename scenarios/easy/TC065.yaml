@@ -1,0 +1,7 @@
+id: TC065
+name: FAQ search test 65
+category: easy
+prompt: Use search_faq. Set query exactly to refund.
+expected_tool: search_faq
+expected_arguments:
+  query: refund
