@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+runner_backup.py
+.venv/
+venv/
+.env
